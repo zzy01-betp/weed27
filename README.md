@@ -74,7 +74,7 @@ Python 3.9 or newer; a CUDA GPU is required for training (evaluated on an A800 8
 optional for inference.
 
 ```bash
-git clone https://github.com/<your-github-username>/weed27.git
+git clone https://github.com/zzy01-betp/weed27.git
 cd weed27
 pip install -r requirements.txt
 ```
