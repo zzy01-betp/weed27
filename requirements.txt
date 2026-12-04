@@ -1,0 +1,16 @@
+# Weed27 evaluation code — dependencies
+# Developed and run with Python 3.9. Versions below are minimums; the exact
+# set used for the reported results is pinned in environment.lock.txt if present.
+
+# Training and inference
+torch>=2.0
+torchvision>=0.15
+timm>=0.9.0
+
+# Data handling and metrics
+numpy>=1.23
+scikit-learn>=1.2
+Pillow>=9.4
+
+# Figures
+matplotlib>=3.6

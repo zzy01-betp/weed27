@@ -1,0 +1,35 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- Local migration artefacts (not part of the released code) ----
+_backup/
+_migrate_paths.py
+
+# ---- Data and weights: obtain from the dataset deposit, do not commit ----
+data/
+元数据集/
+重新整理杂草数据集/
+杂草实验照片/
+inaturlist/
+筛选完成的inatrulist/
+*.pth
+*.pt
+*.ckpt
+
+# ---- Generated outputs ----
+_scan/
+_cache/
+results/
+*results/
+
+# ---- Editors and OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
