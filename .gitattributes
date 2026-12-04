@@ -1,0 +1,9 @@
+# Normalise line endings so the repository behaves the same on Windows, macOS and Linux
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pth binary
+*.pt binary
+*.pdf binary
